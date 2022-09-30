@@ -1,4 +1,4 @@
 ### Welcome to the teals wiki!
-nagativion
+Navigation
 -[programming Languages]
 (programming languages)
