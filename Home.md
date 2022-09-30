@@ -1,3 +1,3 @@
 ### Welcome to the teals wiki!
-###Navigation
+### Navigation
 - [ProgrammingLanguages](programminglanguages)
